@@ -1,7 +1,14 @@
-import { ComponentExample } from "@/components/component-example";
+import { UserForm } from "./components/UserForm";
 
 export function App() {
-return <ComponentExample />;
+  return (
+    <div
+      className="p-6
+    "
+    >
+      <UserForm />
+    </div>
+  );
 }
 
 export default App;
