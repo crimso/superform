@@ -22,16 +22,23 @@ export function UserForm() {
         control={control}
         render={({ field }) => (
           <Field>
-            <Input placeholder="beloka" {...field} />
+            <FieldLabel htmlFor={field.name}>Jméno</FieldLabel>
+
+            <Input id={field.name} {...field} />
+            <FieldDescription>Jmeno here here</FieldDescription>
           </Field>
         )}
       />
       <Controller
         name="lastName"
         control={control}
-        render={({ field }) => {
-          return <Input placeholder="heloka" {...field} />;
-        }}
+        render={({ field }) => (
+          <Field>
+            <FieldLabel htmlFor={field.name}>Příjmení</FieldLabel>
+            <Input id={field.name} {...field} />
+            <FieldDescription>Prijmeni here</FieldDescription>
+          </Field>
+        )}
       />
 
       {/* <Input placeholder="Jméno" {...register("firstName")} />
